@@ -1,0 +1,3 @@
+We fully understand and respect the privacy policies of our users. By using the App, you are expressing your trust in the way we handle your information. We understand that this responsibility is a matter of great importance and we are always committed to protecting you. Information and give you control.
+
+Printsmart app is a completely offline app that works without a network. We don't collect user information. It's a print tool that improves the efficiency of your work and study.
